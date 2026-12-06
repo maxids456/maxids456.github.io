@@ -4,7 +4,7 @@
 #profile-web-page-url: https://t.me/MaxBarVPN
 #support-url: https://t.me/MaxonPS
 vless://2a4ee045-cf03-0003-b064-f176ffbcea22@media.cdnresolve.com:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=media.cdnresolve.com&fp=edge&pbk=xZAjjltv4I1QWSwMuphsMi4jWBs_O9nMnUW6jINka0Q&sid=4580034913ecfd6d&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D1%83%D0%B1%D1%86%D0%BE%D0%B2%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4
-vless://1cd6c14e-6898-4518-be47-6fa86bed9c41@194.187.165.105:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=shop-1.appstop.link&fp=firefox&pbk=kPyoJ_7BRBEQmA_HPHEbCgfF_h--Zr-KzTyfUqg86js&sid=8b5768bd973a3d71&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
+vless://2a4ee045-cf03-000c-b064-f176ffbcea22@media.cdnresolve.com:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=media.cdnresolve.com&fp=edge&pbk=xZAjjltv4I1QWSwMuphsMi4jWBs_O9nMnUW6jINka0Q&sid=4580034913ecfd6d&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
 hysteria2://2a4ee045-cf03-4cec-b064-f176ffbcea22@media.cdnresolve.com:31013?security=tls&fm=%7B%7D&sni=alb.vpnvpn.best#%F0%9F%87%B5%F0%9F%87%B1%20Wi-Fi%20%232
 vless://2a4ee045-cf03-0011-b064-f176ffbcea22@media.cdnresolve.com:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=media.cdnresolve.com&fp=edge&pbk=xZAjjltv4I1QWSwMuphsMi4jWBs_O9nMnUW6jINka0Q&sid=4580034913ecfd6d&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20LTE%20%231
 vless://d7b79187-d62f-4035-840b-a461efe57cd7@82.148.253.137:443?encryption=none&security=reality&sni=atlas.net-test-scan.pro&fp=firefox&pbk=_EM9Z9_ZjMOu6Aug4oRy68t-hIfXmprkjdr3NDj0UhA&sid=e29053bfaaa1ed30&type=xhttp&mode=packet-up&path=%2Fapi%2Fv1%2Fget%2Fdata#%F0%9F%87%B3%F0%9F%87%B1%20LTE%20%232%20%E2%80%A2%20AI

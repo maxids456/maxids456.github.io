@@ -3,7 +3,7 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://t.me/MaxBarVPN
 #support-url: https://t.me/MaxonPS
-vless://2cae9403-b6a4-4da5-9d4b-5e37bc5bbc79@159.194.246.116:24445?flow=xtls-rprx-vision&encryption=none&security=reality&sni=video.moy-sad-ogorod.site&fp=firefox&pbk=NzExXvFV3fCDZapFDxB3yQT8DBUZI5zWK8-n_qjXKCo&sid=096816ee6a84b61e&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D1%83%D0%B1%D1%86%D0%BE%D0%B2%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4
+hysteria2://da0af4d6-2269-421e-9506-95609f74a786@31.76.104.203:9443?security=tls&fm=%7B%7D&sni=onecloudstream.com#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D1%83%D0%B1%D1%86%D0%BE%D0%B2%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4
 vless://da0af4d6-2269-421e-9506-95609f74a786@144.31.172.221:11443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=89.105.212.4&fp=firefox&pbk=bn4juZyzqcj75j1UMk3OWe0k6jxfDxQfZWNje_wDETQ&sid=f98cb81df9b66cd3&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
 vless://16df347e-867e-db34-e467-a23a6f3ca5ca@130.49.10.2:443?encryption=none&security=reality&sni=dl.google.com&fp=chrome&pbk=lDi6FDdd5qUFMjjR1JDidfUU2qE_U1L90VjNTzPyQhs&type=xhttp&mode=auto&path=%2F#%F0%9F%87%B5%F0%9F%87%B1%20Wi-Fi%20%232
 vless://16df347e-867e-db34-e467-a23a6f3ca5ca@130.49.10.3:443?encryption=none&security=reality&sni=download.nvidia.com&fp=chrome&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&type=xhttp&mode=auto&path=%2F#%F0%9F%87%AB%F0%9F%87%AE%20LTE%20%231

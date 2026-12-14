@@ -3,6 +3,11 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://t.me/MaxBarVPN
 #support-url: https://t.me/MaxonPS
+#profile-title: MaxBar VPN 🌐
+#announce: base64:0J3QtSDRgNCw0LHQvtGC0LDQtdGCIFZQTj8g0J3QsNC20LzQuCDQvdCwIPCflIQKINCY0YHQv9C+0LvRjNC30YPQuSDRgdC10YDQstC10YDQsCDQv9C+INC90LDQt9C90LDRh9C10L3QuNGOIPCfpJ0gCvCfka7igI3imYLvuI8g0J/QvtC00LTQtdGA0LbQutCwOiBATWF4b25QUywgQEJhcmFzaGVrMTI=
+#profile-update-interval: 1
+#profile-web-page-url: https://t.me/MaxBarVPN
+#support-url: https://t.me/MaxonPS
 vless://0b864932-734c-4dcd-b448-8241709caa0e@92.242.165.152:2053?encryption=none&security=reality&sni=www.samsung.com&fp=chrome&pbk=f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y&sid=cc981b746a300649&flow=xtls-rprx-vision&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D1%83%D0%B1%D1%86%D0%BE%D0%B2%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4
 vless://f8839ccd-30e6-596c-9577-e0f0880f2a53@ez-pz.top:443?encryption=mlkem768x25519plus.xorpub.0rtt.alCE3mIQAdfpskpOjfEkRl2PKDvZ0JhiD9qEu6XpE2Q&security=tls&sni=ez-pz.top&fp=firefox&alpn=http%2F1.1&type=ws&host=ez-pz.top&path=%2Fws-5de81b60a2073b0ead77f5d3#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
 hysteria2://2b0a0ee1-5ca1-4335-8682-8bef8c54de8a@vasya.lockaway.top:443?security=tls&sni=vasya.lockaway.top&fp=firefox&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20Wi-Fi%20%232

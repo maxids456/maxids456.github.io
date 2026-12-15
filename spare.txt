@@ -3,8 +3,8 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://t.me/MaxBarVPN
 #support-url: https://t.me/MaxonPS
-vless://035751c7-260e-5884-aba8-9f50273e0830@82.25.63.64:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.univ-amu.fr&fp=firefox&pbk=jgDs6wm8w5FODCzLSawgKBkHSAyqUIf_mlKtOcij7zk&sid=b08d1e33&spx=%2F&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
-hysteria2://2b0a0ee1-5ca1-4335-8682-8bef8c54de8a@vasya.lockaway.top:443?security=tls&sni=vasya.lockaway.top&fp=firefox&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20Wi-Fi%20%232
+vless://f68a81be-579b-485e-b5d4-f8c2dfa30a95@cache.caminoso.com:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=s3.burst.ru&fp=firefox&pbk=83UCYTg_ACOg9YZ9cOYw44cVwI_M4lJeHeLygfUZ0xQ&sid=b852fd0bb89d5e7a&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
+vless://f68a81be-579b-485e-b5d4-f8c2dfa30a95@nl-modx.nodexphere.net:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl-modx.nodexphere.net&fp=firefox&pbk=mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20Wi-Fi%20%232
 vless://5274b500-be8f-4739-a415-8581407e80a8@bf9b23t.pl10.hopnode.icu:443?encryption=none&security=reality&sni=bf9b23t.pl10.hopnode.icu&fp=firefox&pbk=QNogTXh3EAEG5ZdLYUoQsic6lhfH67eRu4JpZY3u7XE&sid=a4f123e6171da2aa&spx=%2F&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20LTE%20%231
 vless://035751c7-260e-5884-aba8-9f50273e0830@93.152.206.129:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.leidenuniv.nl&fp=firefox&pbk=ysWDLmj3N5cCK2FOBNDRi2Z653cNNk1bQDr5_f_XEE8&sid=0feef9be&spx=%2F&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20LTE%20%232%20%E2%80%A2%20AI
 vless://035751c7-260e-5884-aba8-9f50273e0830@93.152.211.149:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.uni-goettingen.de&fp=firefox&pbk=kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA&sid=665d61a5&spx=%2F&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20(%D0%AE%D0%A2%2C%20%D0%94%D0%A1%2C%20%D0%A2%D0%93)

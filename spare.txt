@@ -3,6 +3,7 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://t.me/MaxBarVPN
 #support-url: https://t.me/MaxonPS
+vless://4750edf8-dee5-45dc-8fa0-89e967b7271e@6979c3t.fi17.mirabelt.icu:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=6979c3t.fi17.mirabelt.icu&fp=firefox&pbk=qESrnnOrwZZCjmEwEOik39e20QJXqqT5FP89TKGfriI&sid=96e83e6f94c915a0&spx=%2F&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D1%83%D0%B1%D1%86%D0%BE%D0%B2%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4
 vless://cb50f6c1-4425-479d-85ee-fa6c027c66c6@45.88.177.50:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=adventure-finn.mult-universe.ru&fp=firefox&pbk=Iu1pjP6sBtOMgzhyflXOb9Gb6GM4yzttdkqwXPnbtQ0&sid=facabd93fe5b9f41&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Wi-Fi%20%231
 vless://cb50f6c1-4425-479d-85ee-fa6c027c66c6@144.31.158.24:8081?flow=xtls-rprx-vision&encryption=none&security=reality&sni=woody-pecker.mult-universe.ru&fp=firefox&pbk=5qVucogFLYlZOsG8DdX3dZRTr_2llj6_1OtZ9YfoilM&sid=b12ebda62333a16a&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20Wi-Fi%20%232
 vless://cb50f6c1-4425-479d-85ee-fa6c027c66c6@45.88.177.50:443?encryption=none&security=tls&sni=adventure-finn.mult-universe.ru&alpn=http%2F1.1&fp=chrome&type=ws&host=adventure-finn.mult-universe.ru&path=%2Fapi%2Fv2%2Fpl-stream&headers=%7B%0A%20%20%22Host%22%3A%20%22adventure-finn.mult-universe.ru%22%0A%7D#%F0%9F%87%AB%F0%9F%87%AE%20LTE%20%231
